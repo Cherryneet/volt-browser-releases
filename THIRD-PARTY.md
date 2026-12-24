@@ -12,3 +12,8 @@
 В версии для Windows uBlock Origin Lite и Tor поставляются без изменений, браузер запускает их как отдельные программы.
 В версии для Android Tor тоже запускается отдельно, а списки uBlock Origin Lite (uBlock filters, EasyList, EasyPrivacy, Peter Lowe, AdGuard Mobile, RU AdList) пересобраны в `adblock.bin`; их исходные тексты лежат в репозитории uBOL-home.
 Браузер Volt не связан с Tor Project, авторами uBlock Origin и производителями напитка Volt.
+
+## Только в Volt Tenno
+
+- Шрифты Play и Tenor Sans, лицензия SIL Open Font License 1.1, тексты лежат в папке `fonts`.
+- Warframe, персонажи, рисунки и видео принадлежат Digital Extremes Ltd. Volt Tenno — бесплатная фанатская работа, она не связана с Digital Extremes и не одобрена этой компанией.

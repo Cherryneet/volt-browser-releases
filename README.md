@@ -4,6 +4,8 @@
 
 **[Скачать последнюю версию](https://github.com/Cherryneet/volt-browser-releases/releases/latest)**
 
+`VoltTennoSetup.exe` — Volt Tenno, тот же браузер для Windows в стиле Warframe. Ставится рядом с обычным Volt. Это бесплатная фанатская работа, она не связана с Digital Extremes и не одобрена этой компанией.
+
 Windows может предупредить о неизвестном издателе: у файла нет платной цифровой подписи. На телефоне нужно разрешить установку из этого источника.
 
 Лицензии и исходный код чужих компонентов: [THIRD-PARTY.md](THIRD-PARTY.md).
